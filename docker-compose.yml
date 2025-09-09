@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  multi-agent-system:
+    build: .
+    container_name: multi-agent-system
+    volumes:
+      - ./outputs:/app/outputs
+    command: ["python", "multi_agent_prototype.py"]

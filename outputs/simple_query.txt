@@ -1,0 +1,6 @@
+Query: What are the main types of neural networks?
+
+Answer:
+Feedforward Neural Network
+Convolutional Neural Network
+Recurrent Neural Network
